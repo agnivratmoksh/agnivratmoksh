@@ -25,8 +25,6 @@ B.Tech in Electronics Engineering
 
 * C
 * C++
-
-  * Currently revising and practicing OOPs, STL, and advanced concepts
 * JavaScript
 
 ### Web Development
@@ -39,9 +37,7 @@ B.Tech in Electronics Engineering
 
 * Git
 * GitHub
-* Linux
 * SSH
-* NFS
 
 ---
 
