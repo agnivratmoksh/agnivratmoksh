@@ -4,19 +4,16 @@ Electronics Engineering student at IIT Jodhpur who enjoys building things and un
 
 ### 💻 Interests
 
-* Backend Development
-* Systems
 * AI & Machine Learning
 
 ### 🛠️ Tech
 
 **Languages:** C, C++, JavaScript, HTML, CSS, Python
 **Web:** Node.js, Express.js
-**Tools:** Git, GitHub, Linux, SSH
+**Tools:** Git, GitHub
 
 ### 📫 Contact
 
 * Email: [net.mokshsharma@gmail.com](mailto:net.mokshsharma@gmail.com)
-* GitHub: [agnivratmoksh](https://github.com/agnivratmoksh)
 
 > I like breaking things apart to understand how they work.
